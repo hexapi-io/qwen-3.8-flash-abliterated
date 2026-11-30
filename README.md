@@ -1,3 +1,5 @@
+![Qwen 3.8 Flash Abliterated API cover](cover.png)
+
 # Qwen 3.8 Flash Abliterated API on HEX
 
 Qwen 3.8 Flash Abliterated API on HEX with 512K context, image input, streaming and tool calls. OpenAI-compatible examples and OpenCode setup.
